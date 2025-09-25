@@ -50,17 +50,22 @@ function App() {
 
 
             <footer>
-                <TileComponent
-                    titleTile="The Brand"
-                    textAlinea={["Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.", "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."]}
-                />
-                <TileComponent
-                    img={brand}/>
-                <TileComponent
-                    img={our_story}/>
-                <TileComponent
-                    titleTile="Our Story"
-                    textAlinea={["Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.", "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."]}/>
+                <TileComponent>
+                    <h2>The brand</h2>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
+                        labore et dolore magna aliqua.</p>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
+                        labore et dolore magna aliqua.</p>
+                </TileComponent>
+                <TileComponent img={brand} titleImg="Brand" />
+                <TileComponent img={our_story} titleImg="our_story" />
+                <TileComponent>
+                    <h2>Our Story</h2>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
+                        labore et dolore magna aliqua.</p>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
+                        labore et dolore magna aliqua.</p>
+                </TileComponent>
             </footer>
         </div>
     )
